@@ -4,3 +4,5 @@ matplotlib
 seaborn
 torch
 pytest
+scikit-learn
+networkx
